@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"utils/recording.ts -> gif.js\":{\"id\":\"utils/recording.ts -> gif.js\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_gif_js_dist_gif_js.js\"]}}"
